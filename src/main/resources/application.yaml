@@ -1,0 +1,36 @@
+#spring:
+#  datasource:
+#    url: jdbc:oracle:thin:@//74.112.221.41:1522/ellrep
+#    username: ELLREPPRY
+#    password: i6jCiy50T5
+#    driver-class-name: oracle.jdbc.OracleDriver
+
+
+#  application:
+#    name: compromisos
+
+#  sql:
+#    init:
+#      mode: never
+
+#logging:
+#  level:
+#    org.springframework.jdbc.core: DEBUG
+#    com.zaxxer.hikari: DEBUG
+
+server:
+  port: 9006
+
+unifier:
+  base : https://us2.unifier.oraclecloud.com/collahuasi/stage
+  shell : ETA-0009
+  user: $$INTUSUARIOS
+  password : $$INTUSUARIOS
+  bpName : Contratos
+  statusIntegracion : NO MIGRADO
+  descripcionIntegracion : ValorEjemplo
+  status: Integracion_Ellipse
+
+ellipse:
+  user: PJVELOZ@COLLAHUASI.CL
+  pass: xR.1500$
